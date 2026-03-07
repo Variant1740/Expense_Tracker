@@ -1,0 +1,10 @@
+2026-03-01 08:26:10.784 | INFO     | app.services.tracker:load_data:170 - No saved data found. Starting fresh.
+2026-03-01 08:26:10.864 | INFO     | main:lifespan:26 - Starting up — creating database tables...
+2026-03-01 08:26:11.216 | SUCCESS  | main:lifespan:28 - Database ready.
+2026-03-01 08:33:00.676 | WARNING  | app.api.auth_routes:login:114 - Login attempt for non-existent email: user@example.com
+2026-03-01 08:33:44.850 | WARNING  | app.api.auth_routes:login:114 - Login attempt for non-existent email: user@example.com
+2026-03-01 08:38:10.310 | INFO     | main:lifespan:30 - Shutting down.
+2026-03-01 20:30:07.376 | INFO     | app.services.tracker:load_data:170 - No saved data found. Starting fresh.
+2026-03-01 20:30:07.457 | INFO     | main:lifespan:26 - Starting up — creating database tables...
+2026-03-01 20:30:07.687 | SUCCESS  | main:lifespan:28 - Database ready.
+2026-03-01 20:44:17.580 | INFO     | main:lifespan:30 - Shutting down.

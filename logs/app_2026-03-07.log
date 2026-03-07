@@ -1,0 +1,17 @@
+2026-03-07 07:17:09.619 | INFO     | main:lifespan:23 - Starting up — creating database tables...
+2026-03-07 07:17:10.038 | SUCCESS  | main:lifespan:25 - Database ready.
+2026-03-07 07:21:08.987 | SUCCESS  | app.api.auth_routes:register:65 - New user registered: marvelosokon@gmail.com (id=1)
+2026-03-07 07:22:01.815 | SUCCESS  | app.api.auth_routes:login:130 - User logged in: marvelosokon@gmail.com
+2026-03-07 07:40:42.548 | INFO     | main:lifespan:23 - Starting up — creating database tables...
+2026-03-07 07:40:42.560 | SUCCESS  | main:lifespan:25 - Database ready.
+2026-03-07 07:44:52.755 | WARNING  | app.api.auth_routes:login:111 - Failed login attempt for: marvelosokon@gmail.com
+2026-03-07 07:45:17.012 | SUCCESS  | app.api.auth_routes:login:122 - User logged in: marvelosokon@gmail.com
+2026-03-07 07:46:13.812 | SUCCESS  | app.api.auth_routes:login:122 - User logged in: marvelosokon@gmail.com
+2026-03-07 07:49:05.060 | INFO     | main:add_expense:70 - User 'marvelosokon@gmail.com' is adding an expense
+2026-03-07 07:49:05.277 | SUCCESS  | app.services.tracker:add_expense:48 - User 1 added expense: Transportation $25.34
+2026-03-07 07:50:51.563 | INFO     | main:add_expense:70 - User 'marvelosokon@gmail.com' is adding an expense
+2026-03-07 07:50:51.699 | SUCCESS  | app.services.tracker:add_expense:48 - User 1 added expense: Food $15.0
+2026-03-07 07:51:18.457 | INFO     | app.services.tracker:get_expenses:63 - User 1 fetched 2 expenses
+2026-03-07 07:51:26.384 | INFO     | app.services.tracker:generate_pie_chart:130 - Pie chart generated for user 1
+2026-03-07 07:51:26.385 | INFO     | main:get_pie_chart:126 - User 'marvelosokon@gmail.com' requested their pie chart
+2026-03-07 07:53:03.944 | INFO     | main:lifespan:27 - Shutting down.

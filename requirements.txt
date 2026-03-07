@@ -1,0 +1,11 @@
+fastapi            
+uvicorn[standard]  
+sqlmodel          
+pydantic[email]    
+python-multipart   
+matplotlib        
+loguru            
+python-jose[cryptography]  
+passlib[bcrypt]            
+python-dotenv 
+bcrypt==4.0.1

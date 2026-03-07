@@ -1,0 +1,7 @@
+2026-02-21 14:28:25.802 | INFO     | app.services.tracker:load_data:170 - No saved data found. Starting fresh.
+2026-02-21 14:28:25.971 | INFO     | main:lifespan:26 - Starting up — creating database tables...
+2026-02-21 14:28:26.558 | SUCCESS  | main:lifespan:28 - Database ready.
+2026-02-21 14:37:50.064 | WARNING  | app.api.auth_routes:login:114 - Login attempt for non-existent email: marvelosokon@gmail.com
+2026-02-21 14:41:01.370 | WARNING  | app.api.auth_routes:login:114 - Login attempt for non-existent email: user@example.com
+2026-02-21 14:41:26.051 | WARNING  | app.api.auth_routes:login:114 - Login attempt for non-existent email: user@example.com
+2026-02-21 14:43:20.634 | WARNING  | app.api.auth_routes:login:114 - Login attempt for non-existent email: marvelosokon@gmail.com
