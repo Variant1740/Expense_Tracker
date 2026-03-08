@@ -18,6 +18,5 @@ def create_db_and_tables():
 
 
 def get_session() -> Generator[Session, None, None]:
-    with Session(engine) as session:    # 'with' block: automatically calls session.close() on exit
-        yield session                   # Hand the open session to the route handler
-                                        # Session is closed when the request completes (success or error)
+    with Session(engine) as session:    
+        yield session               
